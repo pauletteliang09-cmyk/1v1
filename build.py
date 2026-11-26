@@ -78,5 +78,5 @@ document.getElementById("f").addEventListener("submit",async function(e){
 </html>
 """
 page = page.replace("%SALT%", b(salt)).replace("%IV%", b(iv)).replace("%CT%", b(ct)).replace("%ITER%", str(ITER))
-open(os.path.join(here, "index.html"), "w").write(page)
+out = os.path.join(here, "kcl_rm603_jzl", "index.html"); os.makedirs(os.path.dirname(out), exist_ok=True); open(out, "w").write(page)
 print("index.html written,", len(page), "bytes")

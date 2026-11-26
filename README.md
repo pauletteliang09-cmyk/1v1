@@ -2,9 +2,9 @@
 
 Materials for a two-hour one-on-one session on the 7SSMM603 Research Methods data-analysis coursework (Fama–MacBeth regressions on the cross-section of US stock returns).
 
-`index.html` is a single password-locked page. Its content is encrypted with AES-256-GCM (key derived with PBKDF2-SHA256, 600,000 iterations) and is only decrypted in the browser after the correct password is entered. Nothing readable is stored in this repository.
+`kcl_rm603_jzl/index.html` is a single password-locked page. Its content is encrypted with AES-256-GCM (key derived with PBKDF2-SHA256, 600,000 iterations) and is only decrypted in the browser after the correct password is entered. Nothing readable is stored in this repository.
 
-Open it at: https://pauletteliang09-cmyk.github.io/1v1/
+Open it at: https://pauletteliang09-cmyk.github.io/1v1/kcl_rm603_jzl/
 
 What the page contains:
 
